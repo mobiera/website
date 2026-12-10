@@ -5,7 +5,7 @@
   },
   "eyebrow": "Legal",
   "title": "Privacy policy",
-  "lead": "Last updated: at launch. This policy is pending legal review.",
+  "lead": "Last updated: September 27, 2026. This policy is pending legal review.",
   "who": {
     "title": "Who is responsible",
     "body": "[[legalName]], [[legalRegistration]], [[legalAddress]], is the data controller for [[siteDomain]]. Data-protection contact: <mail>{email}</mail>."
