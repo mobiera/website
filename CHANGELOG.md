@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.9.1](https://github.com/mobiera/website/compare/v1.9.0...v1.9.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **privacy:** show last-updated date instead of "at launch" ([1f98e55](https://github.com/mobiera/website/commit/1f98e55e43ed62bd7aef10da4c99b9441c95bf33))
+* **privacy:** show last-updated date instead of "at launch" ([ed6e094](https://github.com/mobiera/website/commit/ed6e09430bb2dcd44e459c4363f2bad8b20e7498))
+
 ## [1.9.0](https://github.com/mobiera/website/compare/v1.8.1...v1.9.0) (2026-09-28)
 
 
